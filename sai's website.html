@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Saidatul Azren | Personal Website</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    body,h1,h2,h3,h4,h5,h6 {
+      font-family: "Lato", sans-serif;
+    }
+
+    body, html {
+      height: 100%;
+      color: #777;
+      line-height: 1.8;
+    }
+      body {
+    background-color: #fff0f5; /* soft pink */
+    }
+
+
+    .bgimg-1, .bgimg-2, .bgimg-3 {
+      background-attachment: fixed;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .bgimg-1 {
+      background-image: url('me1.jpg');
+      min-height: 100%;
+    }
+
+    .bgimg-2 {
+      background-image: url("red.jpg");
+      min-height: 400px;
+    }
+
+    .bgimg-3 {
+      background-image: url("pink.jpg");
+      min-height: 400px;
+    }
+
+    .w3-wide {
+      letter-spacing: 10px;
+    }
+
+    @media only screen and (max-device-width: 1600px) {
+      .bgimg-1, .bgimg-2, .bgimg-3 {
+        background-attachment: scroll;
+        min-height: 400px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="w3-top">
+  <div class="w3-bar" id="myNavbar">
+
+    <a class="w3-bar-item w3-button w3-hover-black w3-hide-medium w3-hide-large w3-right"
+       href="javascript:void(0);"
+       onclick="toggleFunction()">
+      <i class="fa fa-bars"></i>
+    </a>
+
+    <a href="#home" class="w3-bar-item w3-button">HOME</a>
+
+    <a href="#about" class="w3-bar-item w3-button w3-hide-small">
+      <i class="fa fa-user"></i> ABOUT
+    </a>
+
+    <a href="#education" class="w3-bar-item w3-button w3-hide-small">
+      <i class="fa fa-graduation-cap"></i> EDUCATION
+    </a>
+
+
+    <a href="#experience" class="w3-bar-item w3-button w3-hide-small">
+      <i class="fa fa-briefcase"></i> EXPERIENCE
+    </a>
+
+    <a href="#portfolio" class="w3-bar-item w3-button w3-hide-small">
+      <i class="fa fa-th"></i> GALLERY
+    </a>
+
+    <a href="#contact" class="w3-bar-item w3-button w3-hide-small">
+      <i class="fa fa-envelope"></i> CONTACT
+    </a>
+
+    <a href="#" class="w3-bar-item w3-button w3-hide-small w3-right w3-hover-red">
+      <i class="fa fa-search"></i>
+    </a>
+
+  </div>
+
+  <!-- Navbar small screen -->
+  <div id="navDemo" class="w3-bar-block w3-white w3-hide w3-hide-large w3-hide-medium">
+    <a href="#about" class="w3-bar-item w3-button" onclick="toggleFunction()">ABOUT</a>
+    <a href="#education" class="w3-bar-item w3-button" onclick="toggleFunction()">EDUCATION</a>
+    <a href="#experience" class="w3-bar-item w3-button" onclick="toggleFunction()">EXPERIENCE</a>
+    <a href="#gallery" class="w3-bar-item w3-button" onclick="toggleFunction()">GALLERY</a>
+    <a href="#contact" class="w3-bar-item w3-button" onclick="toggleFunction()">CONTACT</a>
+    <a href="#" class="w3-bar-item w3-button">SEARCH</a>
+  </div>
+</div>
+
+<!-- Home -->
+<div class="bgimg-1 w3-display-container w3-opacity-min" id="home">
+  <div class="w3-display-middle w3-center">
+    <span class="w3-padding-large w3-pink w3-round-large w3-xlarge w3-wide w3-animate-opacity">
+      ♡ SAIDATUL <span class="w3-hide-small">AZREEN</span> ♡
+    </span>
+  </div>
+</div>
+
+<!-- About -->
+<div class="w3-content w3-container w3-padding-64" id="about">
+
+  <div class="w3-card w3-padding w3-pink w3-center w3-round-large"
+       style="max-width:300px; margin:auto;">
+    <h3>ABOUT ME</h3>
+  </div>
+
+  <p class="w3-center"><em>Personal Information</em></p>
+
+  <p class="w3-center">
+    Hello! My name is Saidatul Azreen.
+    This personal website is created as part of an academic requirement.
+    It contains information about myself, my interests and my gallery.
+  </p>
+
+  <div class="w3-row w3-padding-32">
+
+    <div class="w3-col m6 w3-center w3-padding-large">
+      <p class="w3-large"><b>Saidatul Azreen</b></p>
+
+      <img src="me.JPG"
+           class="w3-round-large w3-image w3-hover-opacity"
+           width="220"
+           alt="Photo of Saidatul Azreen">
+
+      <p class="w3-small w3-text-black">
+        Information Management Student
+      </p>
+    </div>
+
+    <div class="w3-col m6 w3-padding-large">
+      <p>
+        I was born and raised in Negeri Sembilan. I consider myself a responsible,
+        motivated and positive person who enjoys learning new things. I am able to
+        work independently as well as in a team environment.
+      </p>
+
+      <p>
+        In my free time, I enjoy listening music, editing photos and exploring creative
+        designs. I believe that creativity plays an important role in expressing
+        ideas and emotions.
+      </p>
+
+      <p>
+        Through my studies, I have learned basic skills in information management,
+        record handling and simple web design. This website reflects my effort in
+        applying what I have learned in class.
+      </p>
+    </div>
+
+  </div>
+</div>
+<!-- EDUCATION HEADER -->
+<div id="education-header" style="
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('edu.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height:350px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+">
+  <h3 style="letter-spacing:4px; margin:0;">EDUCATION</h3>
+</div>
+<!-- EDUCATION -->
+<div class="w3-content w3-container w3-padding-64" id="education">
+
+  <div class="w3-card w3-white w3-round-large w3-padding-32 w3-hover-shadow">
+    
+    <h3 class="w3-center w3-margin-bottom">My Education</h3>
+
+    <!-- Diploma -->
+    <div class="w3-row-padding w3-margin-bottom">
+      <div class="w3-col m3 w3-center">
+        <i class="fa fa-university w3-xxlarge w3-text-pink"></i>
+      </div>
+      <div class="w3-col m9">
+        <p><b>Diploma in Information Management</b><br>
+        Universiti Teknologi MARA (UiTM) Rembau<br>
+        <span class="w3-text-grey">2023 – Present</span></p>
+        <p>
+          Studying records management, metadata, information systems,
+          and basic web design as part of academic training.
+        </p>
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- School -->
+    <div class="w3-row-padding">
+      <div class="w3-col m3 w3-center">
+        <i class="fa fa-graduation-cap w3-xxlarge w3-text-pink"></i>
+      </div>
+      <div class="w3-col m9">
+        <p><b>Sijil Pelajaran Malaysia (SPM)</b><br>
+        Secondary School, Negeri Sembilan<br>
+        <span class="w3-text-black">2022</span></p>
+      </div>
+    </div>
+
+  </div>
+</div>
+<!-- EXPERIENCE HEADER -->
+<div id="firstdivision" style="
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('blue.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height:350px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+">
+  <div>
+    <h1 style="letter-spacing:4px;">MY EXPERIENCE</h1>
+    <p style="opacity:0.9;">learning • growing • discovering</p>
+  </div>
+</div>
+
+<div class="w3-content w3-container w3-padding-64" id="experience">
+
+  <!-- Experience Card -->
+  <div class="w3-card w3-white w3-round-large w3-padding-32 w3-hover-shadow">
+    <div class="w3-row-padding">
+
+      <!-- Logo Section -->
+      <div class="w3-col m4 w3-center w3-margin-bottom">
+        <div style="
+          width:140px;
+          height:100px;
+          margin:auto;
+          display:flex;
+          align-items:center;
+          justify-content:center;
+        ">
+          <img src="logo.jpg"
+               alt="Organization Logo"
+               style="width:100%; height:100%; object-fit:contain;">
+        </div>
+
+        <h3 class="w3-margin-top">Industrial Training</h3>
+        <p class="w3-small w3-text-black">2025</p>
+      </div>
+
+      <!-- Content Section -->
+      <div class="w3-col m8">
+        <p><b>Organization:</b><br>
+        Pejabat Daerah dan Tanah Kuala Pilah</p>
+
+        <p>
+          During my industrial training, I gained hands-on experience in handling
+          records, managing documents, and performing administrative tasks in a
+          professional working environment.
+        </p>
+
+        <p>
+          I learned the importance of accuracy, responsibility, and teamwork.
+          This experience also helped me improve my communication skills and
+          understand how information management is applied in real practice.
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Skills -->
+  <div class="w3-padding-64">
+    <p class="w3-large w3-center w3-text-grey">I’m really good at:</p>
+
+    <p class="w3-wide"><i class="fa fa-folder-open"></i> Record Handling</p>
+    <div class="w3-light-grey w3-round w3-margin-bottom">
+      <div class="w3-container w3-pink w3-round w3-center" style="width:90%">90%</div>
+    </div>
+
+    <p class="w3-wide"><i class="fa fa-briefcase"></i> Administration</p>
+    <div class="w3-light-grey w3-round w3-margin-bottom">
+      <div class="w3-container w3-pink w3-round w3-center" style="width:85%">85%</div>
+    </div>
+
+    <p class="w3-wide"><i class="fa fa-users"></i> Teamwork</p>
+    <div class="w3-light-grey w3-round">
+      <div class="w3-container w3-pink w3-round w3-center" style="width:80%">80%</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- Experience Stats -->
+<div class="w3-row w3-center w3-dark-grey w3-padding-32">
+  <div class="w3-quarter w3-section">
+    <span class="w3-xlarge">100+</span><br>
+    Records Managed
+  </div>
+
+  <div class="w3-quarter w3-section">
+    <span class="w3-xlarge">20+</span><br>
+    Files Organized
+  </div>
+
+  <div class="w3-quarter w3-section">
+    <span class="w3-xlarge">10+</span><br>
+    Administrative Tasks
+  </div>
+
+  <div class="w3-quarter w3-section">
+    <span class="w3-xlarge">1</span><br>
+    Industrial Training
+  </div>
+</div>
+
+<!-- GALLERY HEADER -->
+<div id="gallery-header" style="
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('red.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height:350px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+">
+  <h3 style="letter-spacing:4px; margin:0;">GALLERY</h3>
+</div>
+
+<!-- PORTFOLIO -->
+<div class="w3-content w3-container w3-padding-64" id="portfolio">
+  <h3 class="w3-center">MY PHOTOS</h3>
+  <p class="w3-center w3-text-grey"><em>Click to view</em></p>
+
+  <div class="w3-row-padding w3-center w3-margin-top">
+    <div class="w3-col m3 w3-margin-bottom">
+      <img src="sai.jpg" style="width:100%" class="w3-hover-opacity w3-round">
+    </div>
+    <div class="w3-col m3 w3-margin-bottom">
+      <img src="sai1.jpg" style="width:100%" class="w3-hover-opacity w3-round">
+    </div>
+    <div class="w3-col m3 w3-margin-bottom">
+      <img src="sai2.jpg" style="width:100%" class="w3-hover-opacity w3-round">
+    </div>
+    <div class="w3-col m3 w3-margin-bottom">
+      <img src="sai3.jpg" style="width:100%" class="w3-hover-opacity w3-round">
+    </div>
+  </div>
+</div>
+
+<!-- YOUTUBE HEADER WITH IMAGE -->
+<div style="
+  background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('youtube.jpg');
+  background-size:cover;
+  background-position:center;
+  color:white;
+  text-align:center;
+  padding:40px 20px;
+  margin-top:40px;
+">
+  <h3 style="margin:0; letter-spacing:3px;">YOUTUBE</h3>
+  <p style="margin:5px 0 0; font-size:14px;">My Favourite Song 🎶</p>
+</div>
+
+<!-- YOUTUBE CONTENT -->
+<div style="text-align:center; margin:40px;">
+  <a href="https://youtu.be/JSFG-IE8n_c" target="_blank">
+    <img src="https://img.youtube.com/vi/JSFG-IE8n_c/hqdefault.jpg"
+         alt="Watch my favourite song on YouTube"
+         style="max-width:100%; border-radius:12px;">
+  </a>
+  <p style="margin-top:10px;">Click to watch on YouTube</p>
+</div>
+
+<!-- CONTACT HEADER -->
+<div id="contact-header" style="
+  background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('pink.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height:350px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+">
+  <h3 style="letter-spacing:4px; margin:0;">CONTACT</h3>
+</div>
+
+<div class="w3-content w3-container w3-padding-64" id="contact">
+  <h3 class="w3-center">CONTACT ME</h3>
+
+  <p>
+    📍 Address: Pilah, Negeri Sembilan<br>
+    📞 Phone: 017-2335780<br>
+    📧 Email: 2023456744@student.uitm.edu.my
+  </p>
+
+  <p>Swing by for a cup of <i class="fa fa-coffee"></i>, or leave me a note:</p>
+
+  <form action="/action_page.php" target="_blank">
+    <div class="w3-row-padding" style="margin:0 -16px 8px -16px">
+      <div class="w3-half">
+        <input class="w3-input w3-border" type="text" placeholder="Name" required name="Name">
+      </div>
+      <div class="w3-half">
+        <input class="w3-input w3-border" type="text" placeholder="Email" required name="Email">
+      </div>
+    </div>
+    <input class="w3-input w3-border" type="text" placeholder="Message" required name="Message">
+    <button class="w3-button w3-black w3-right w3-section" type="submit">
+      <i class="fa fa-paper-plane"></i> SEND MESSAGE
+    </button>
+  </form>
+</div>
+
+<!-- Footer -->
+<footer class="w3-center w3-black w3-padding-64 w3-opacity w3-hover-opacity-off">
+  <a href="#home" class="w3-button w3-light-grey">
+    <i class="fa fa-arrow-up w3-margin-right"></i>To the top
+  </a>
+
+  <div class="w3-xlarge w3-section">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-tik tok w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+
+  <p>
+    Powered by <a href="https://nsembilan.uitm.edu.my/rembau/"
+                   title="W3.CSS" target="_blank" class="w3-hover-text-green">RaO</a>
+  </p>
+</footer>
